@@ -39,7 +39,7 @@ export default function EditFakultas() {
 				singkatan: formData.singkatan.trim(),
 			};
 
-			await axios.put(
+			await axios.patch(
 				`https://newexpresssi5a-weld.vercel.app/api/fakultas/${id}`,
 				payload
 			);
